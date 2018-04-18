@@ -50,9 +50,12 @@ Welcome to the QQItemSlideLayoutDemo wiki!
 
 # view.onTouchEvent 
 
-指定 performClick
+执行  performClick
+
 mOnClickListener.onClick
+
 被执行 
+
 
 而performClick在onTouchListener中被调用
 
@@ -199,18 +202,23 @@ onInterceptTouchEvent
 
 
 onTouchEvent
+
+
     mOnClickListener.onClick
-
-
 	
 onInterceptTouchEvent不拦截， 
+
  mOnTouchListener.onTouch
+
  onTouchEvent
+
  是不会走的
  除非被判定为 滑动事件
  
  只要子view不拦截事件， 则事件可以被父View收到
+
  针对子View设置了点击事件， 则子View将拦截 down和up事件， 
+
  但是 如果产生了 move事件， 则子view不会拦截， 并且 up事件也不会再拦截了
  
  
@@ -220,6 +228,7 @@ onInterceptTouchEvent不拦截，
 # 我需要知道， 手指当前在哪个item上
 
 思路给item设置个 mOnTouchListener
+
 获取手指是哪个 item 
 
 
