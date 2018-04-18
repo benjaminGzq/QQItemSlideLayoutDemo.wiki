@@ -8,6 +8,7 @@ Welcome to the QQItemSlideLayoutDemo wiki!
 
 # mOnTouchListener.onTouch 和 onTouchEvent执行顺序
 
+````
  public boolean dispatchTouchEvent(MotionEvent event) {
       ... 
 	  ... 
@@ -45,7 +46,8 @@ Welcome to the QQItemSlideLayoutDemo wiki!
         return result;
     }
 
-	
+````
+
 # view.onTouchEvent 
 
 指定 performClick
@@ -58,7 +60,7 @@ mOnClickListener.onClick
 
 所以 mOnClickListener.onClick 在 mOnTouchListener.onTouch后被调用啦
 
-
+````
 
 public boolean onTouchEvent(MotionEvent event) {
       ... 
@@ -183,7 +185,8 @@ public boolean onTouchEvent(MotionEvent event) {
         return false;
     }
 	
-	
+````
+
 # 综上事件执行的顺序是
 
 http://daemon369.github.io/android/2014/08/25/android-OnTouchListener-OnClickListener-OnLongClickListener
