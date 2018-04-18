@@ -198,22 +198,15 @@ dispatchTouchEvent
 
 onInterceptTouchEvent
 
-   mOnTouchListener.onTouch
-
+mOnTouchListener.onTouch
 
 onTouchEvent
 
-
-    mOnClickListener.onClick
+mOnClickListener.onClick
 	
-onInterceptTouchEvent不拦截， 
+onInterceptTouchEvent不拦截， mOnTouchListener.onTouch,  onTouchEvent 是不会走的,
 
- mOnTouchListener.onTouch
-
- onTouchEvent
-
- 是不会走的
- 除非被判定为 滑动事件
+除非被判定为 滑动事件
  
  只要子view不拦截事件， 则事件可以被父View收到
 
