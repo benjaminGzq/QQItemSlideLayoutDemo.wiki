@@ -5,6 +5,10 @@ Welcome to the QQItemSlideLayoutDemo wiki!
 不要用RecyclerView的直接父布局来拦截触摸事件，
 直接用RecyclerView对获取的触摸事件进行判断，
 
+# 事件传递至View的dispatchTouchEvent()时， 首先会判断OnTouchListener是否存在，倘若存在，则执行onTouch()，若onTouch()未对事件进行消费，事件将继续交由onTouchEvent处理，根据上面分析可知，View的onClick事件是在onTouchEvent的ACTION_UP中触发的，因此，onTouch事件优先于onClick事件。
+
+
+
 
 # mOnTouchListener.onTouch 和 onTouchEvent执行顺序
 
